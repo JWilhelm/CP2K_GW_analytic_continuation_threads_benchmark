@@ -26,7 +26,11 @@ Both versions are built from the same CP2K commit, `62e18c26` of 30 December 202
 | GW_MoS2_aug-SZV_k16 | 4 | This pull request | 2 | 29.6 | 3.8 | 2.443, 2.443 | 808 |
 | GW_MoS2_aug-SZV_k16 | 4 | This pull request | 3 | 29.5 | 3.8 | 2.443, 2.443 | 817 |
 | GW_Si_aug-TZVP_k8 | 1 | Current CP2K master | 1 | 568.3 | 8.2 | 1.164, 3.212 | 2278 |
+| GW_Si_aug-TZVP_k8 | 1 | Current CP2K master | 2 | 570.0 | 8.2 | 1.164, 3.212 | 2428 |
+| GW_Si_aug-TZVP_k8 | 1 | Current CP2K master | 3 | 569.9 | 8.2 | 1.164, 3.212 | 2261 |
 | GW_Si_aug-TZVP_k8 | 1 | This pull request | 1 | 566.8 | 8.2 | 1.164, 3.212 | 2455 |
+| GW_Si_aug-TZVP_k8 | 1 | This pull request | 2 | 570.9 | 8.2 | 1.164, 3.212 | 2419 |
+| GW_Si_aug-TZVP_k8 | 1 | This pull request | 3 | 571.5 | 8.2 | 1.164, 3.212 | 2374 |
 | GW_Si_aug-TZVP_k8 | 4 | Current CP2K master | 1 | 230.5 | 20.8 | 1.164, 3.212 | 1427 |
 | GW_Si_aug-TZVP_k8 | 4 | Current CP2K master | 2 | 230.8 | 20.7 | 1.164, 3.212 | 1415 |
 | GW_Si_aug-TZVP_k8 | 4 | Current CP2K master | 3 | 229.7 | 20.4 | 1.164, 3.212 | 1422 |
